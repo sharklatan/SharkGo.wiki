@@ -49,7 +49,7 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
    ./SharkGo
 
 
-## How to Use:
+### How to Use:
 
 **Find iDevice:**
 
