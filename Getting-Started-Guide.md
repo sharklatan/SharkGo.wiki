@@ -59,7 +59,7 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
   
 ---
 
-## Search location/coordinates:
+**Search location/coordinates:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/aa5ae090-0351-42e7-876f-93d831071c04)
 
@@ -67,9 +67,8 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
   You can also manually place a pin on the map by double-clicking anywhere.
   
 ---
-## Set/Stop Fake Location
 
-# **Set Fake Location:**
+**Set Fake Location:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/479927c4-62ea-483d-a777-4a5eea7d6239)
 
@@ -77,6 +76,7 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
   Confirm your fake location using Apple Maps, Google Maps, etc.
 
 ---
+
 **Stop Fake Locatio:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/05d6ae96-5fca-4e76-9b9e-525bfd2ae5fb)
@@ -87,12 +87,13 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
 (Your device will also have a Developer menu now shown in Settings. You can get rid of it by restarting your iDevice.)
 
 ---
+
 **Routes:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/0f8034d6-1b90-482e-b802-6a3d5309ac7d)
 
 
-#### Select a Location:
+**Select a Location:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/f2c6f912-a1f7-4a0f-aa26-a09707cd7533)
 
@@ -100,7 +101,7 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
 * **Description:** Choose a location from the dropdown menu or click on the map to select a location.
 * **Selection:** [List of available locations or map selection]
 
-#### Select a Speed:
+**Select a Speed:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/82da6eba-36b2-4394-9356-43f8d890e0d9)
 
@@ -108,21 +109,21 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
 * **Description:** Choose a speed from the dropdown menu.
 * **Selection:** [List of available speeds]
 
-#### Submit:
+**Submit:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/8fae4293-6a38-4ff1-b82e-79ff0df3cca2)
 
 
 * **Description:** Click the "Submit" button after selecting a location (either from the dropdown menu or by clicking on the map) and speed to confirm your choices.
 
-#### Start Route:
+**Start Route:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/1d13636c-2dfe-42ab-92d0-8f05e7f2795c)
 
 
 * **Description:** After submitting your selections, click the "Start Route" button to begin the route at the selected location and speed.
 
-#### Stop Route:
+**Stop Route:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/27cf153f-ede7-445c-8d5a-1dcf63412bfd)
 
@@ -130,6 +131,7 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
 * **Description:** To stop the route, click the "Stop Route" button. This will halt the character's movement and return them to the last location they were at before starting the route.
 
 ---
+
 **Random Walk:** 
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/5a4645e2-a772-45e5-9726-2e02a9ceadf2)
