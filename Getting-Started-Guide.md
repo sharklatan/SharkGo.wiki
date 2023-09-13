@@ -135,6 +135,7 @@ Start a random walk from the selected location, with the speed determined by the
 
 ---
 ## Wi-Fi Sync:
+
 Moreover, on Windows and MacOS, if you activate Wi-Fi synchronization in iTunes/Finder, your iDevice can be controlled without being connected by cable (requires an initial cable connection to enable Wi-Fi synchronization).
 ---
 
