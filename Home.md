@@ -20,7 +20,7 @@ SharkGo includes the following key features:
 
 ### Getting Started
 
-If you're new to SharkGo, we recommend starting with our [Getting Started Guide](link-to-getting-started.md). This guide will walk you through the installation process and provide basic usage instructions.
+If you're new to SharkGo, we recommend starting with our [Getting Started Guide](https://github.com/sharklatan/SharkGo/wiki/Getting-Started-Guide). This guide will walk you through the installation process and provide basic usage instructions.
 
 ### Documentation
 
