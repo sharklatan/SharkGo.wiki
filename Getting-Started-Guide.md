@@ -66,6 +66,8 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
   You can also manually place a pin on the map by double-clicking anywhere.
   
 ---
+## Set/Stop Fake Location
+
 **Set Fake Location:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/479927c4-62ea-483d-a777-4a5eea7d6239)
