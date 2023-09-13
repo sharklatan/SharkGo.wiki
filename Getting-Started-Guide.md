@@ -58,7 +58,8 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
 * Connect your iDevice to your computer. Click the "Find iDevice" button and select your iDevice from the list.
   
 ---
-**Search location/coordinates:**
+
+## Search location/coordinates:
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/aa5ae090-0351-42e7-876f-93d831071c04)
 
@@ -68,7 +69,7 @@ Once you have downloaded SharkGo, follow these steps to run it on your system:
 ---
 ## Set/Stop Fake Location
 
-**Set Fake Location:**
+# **Set Fake Location:**
 
 ![image](https://github.com/sharklatan/SharkGo/assets/5210221/479927c4-62ea-483d-a777-4a5eea7d6239)
 
