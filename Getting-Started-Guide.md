@@ -148,7 +148,6 @@ Moreover, on Windows and MacOS, if you activate Wi-Fi synchronization in iTunes/
 
 ## Creating and Loading Custom Routes
 
-# Creating Custom Routes for SharkGo
 
 In SharkGo Version 2.0.0.3, you can create custom routes to enhance your spoofing experience. Follow these simple steps to create and add custom routes:
 
