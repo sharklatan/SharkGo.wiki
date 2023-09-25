@@ -8,8 +8,8 @@ Before you begin, make sure your system meets the following requirements:
 
 ### Windows
 
-- [.NET Framework 4.5.1 or newer](https://dotnet.microsoft.com/download/dotnet-framework) (pre-installed on Windows 8 & Windows 10)
-- [iTunes](https://www.apple.com/itunes/download/) (Microsoft Store version or Win32/Win64 is fine)
+- [~~.NET Framework 4.5.1 or newer~~](https://dotnet.microsoft.com/download/dotnet-framework) .NET 6 (the SharkGo [setup.exe](https://github.com/sharklatan/SharkGo/releases) installer will handle the installation of the prerequisites needed to run on Windows.)
+- [iTunes](https://www.apple.com/itunes/download/) (Do not install the Microsoft Store version; choose either 32-bit or 64-bit)
 - [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 
 ### Mac OSX
