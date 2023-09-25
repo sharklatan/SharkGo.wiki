@@ -148,26 +148,38 @@ Moreover, on Windows and MacOS, if you activate Wi-Fi synchronization in iTunes/
 
 ## Creating and Loading Custom Routes
 
-In SharkGo Version 2.0.0.3, you can create custom routes to enhance your spoofing experience. Follow these simple steps to create and load custom routes:
+# Creating Custom Routes for SharkGo
 
-1. Plan Your Route on Google Maps:
+In SharkGo Version 2.0.0.3, you can create custom routes to enhance your spoofing experience. Follow these simple steps to create and add custom routes:
+
+1. **Plan Your Route on Google Maps:**
    - Open Google Maps in your browser.
    - Select "Walking" as the method of transportation.
    - Add waypoints and stops along your desired route.
 
-2. Copy the Route URL:
+2. **Copy the Route URL:**
    - Once you've finished planning your route on Google Maps, copy the URL from your browser's address bar.
 
-3. Convert the Route to GPX with [MapsToGPX](https://mapstogpx.com):
-   - Visit the website [MapsToGPX](https://mapstogpx.com) in your browser.
-   - Paste the URL of the Google Maps route you copied into the provided field on the page.
-   - Click the button to convert the route to GPX.
-   - Download the generated GPX file.
+3. **Convert the Route to GPX:**
+   - Visit [MapsToGPX.com](https://mapstogpx.com).
+   - Paste the copied Google Maps route URL into the provided field.
+   - Click the conversion button to generate a GPX file.
 
-4. Load the Custom Route in SharkGo:
-   - In SharkGo, the loading of custom routes happens automatically the first time you click the "Find iDevice" button.
-   - Custom routes will be detected and appear in the route selection in the dropdown menu.
-   - Now, you can choose and select your custom route from the list.
+4. **Save the GPX File:**
+   - Download the GPX file created by MapsToGPX.com.
+
+5. **Add GPX to SharkGo:**
+   - In your SharkGo installation directory, navigate to the 📁 gpx/route/Custom folder.
+   - Place the downloaded GPX file into this folder.
+
+6. **Ready to Use:**
+   - Your custom GPX file is now ready to use within SharkGo.
+
+**Note**: Ensure that you've placed your GPX files in the Custom folder before running SharkGo. When you click the "find idevice" button, the program will locate all GPX files in this folder for your selection.
+
+**Illustrative Images:**
+- [Add images here to illustrate the steps visually.]
+
 
 ---
 
