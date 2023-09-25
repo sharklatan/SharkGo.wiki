@@ -156,6 +156,9 @@ In SharkGo Version 2.0.0.3, you can create custom routes to enhance your spoofin
    - Select "Walking" as the method of transportation.
    - Add waypoints and stops along your desired route.
 
+![image](https://github.com/sharklatan/SharkGo/assets/5210221/e5143fe8-631a-41a0-a88f-95346b71e5d5)
+
+
 2. **Copy the Route URL:**
    - Once you've finished planning your route on Google Maps, copy the URL from your browser's address bar.
 
@@ -164,6 +167,9 @@ In SharkGo Version 2.0.0.3, you can create custom routes to enhance your spoofin
    - Paste the copied Google Maps route URL into the provided field.
    - Click the conversion button to generate a GPX file.
 
+![image](https://github.com/sharklatan/SharkGo/assets/5210221/5eb05373-3bbc-4154-8209-049b98c7049f)
+
+
 4. **Save the GPX File:**
    - Download the GPX file created by MapsToGPX.com.
 
@@ -171,13 +177,19 @@ In SharkGo Version 2.0.0.3, you can create custom routes to enhance your spoofin
    - In your SharkGo installation directory, navigate to the 📁 gpx/route/Custom folder.
    - Place the downloaded GPX file into this folder.
 
+Windows:
+![image](https://github.com/sharklatan/SharkGo/assets/5210221/2e5026f5-5a3f-45eb-9ca5-e9b0eee59771)
+
+
 6. **Ready to Use:**
    - Your custom GPX file is now ready to use within SharkGo.
 
+![image](https://github.com/sharklatan/SharkGo/assets/5210221/9cb89aeb-bc0e-4634-87a4-b3cce94775ad)
+
+
 **Note**: Ensure that you've placed your GPX files in the Custom folder before running SharkGo. When you click the "find idevice" button, the program will locate all GPX files in this folder for your selection.
 
-**Illustrative Images:**
-- [Add images here to illustrate the steps visually.]
+
 
 
 ---
